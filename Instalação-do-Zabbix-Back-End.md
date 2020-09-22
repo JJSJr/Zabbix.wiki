@@ -47,9 +47,9 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
     DBUser=zabbix
     DBPassword=zabbix
       
-#10. Agora precisa-se instalar os pacotes do PHP, necessarios para o front-end do Zabbix.
+#10. Agora precisa-se instalar os pacotes do PHP, necessários para o front-end do Zabbix.
 
-#   Segundo os pre-requisitos da documentacao do Zabbix (https://www.zabbix.com/documentation/current/pt/manual/installation/requirements), para funcionar o front-end sao necessarios instalar os seguintes pacotes:
+#Segundo os pre-requisitos da documentacao do Zabbix (https://www.zabbix.com/documentation/current/pt/manual/installation/requirements), para funcionar o front-end sao necessarios instalar os seguintes pacotes:
 
     apt-get install 
     php7.2, 
@@ -66,17 +66,16 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
     session,
     sockets
 
+#Sendo que, diferente do que preve a documentação os seguintes pacotes nao sao necessarios, pois sera usado o banco de dados mysql:
 
-#   Sendo que, diferente do que preve a documentação os seguintes pacotes nao sao necessarios, pois sera usado o banco de dados mysql:
-
-#   ibm_db2
-#   oci8
-#   pgsql
-#   sqlite3
+   ibm_db2
+   oci8
+   pgsql
+   sqlite3
 
 #11. Para atender a documentacao do zabbix no que diz respeito ao frontend e do local que foi instalado e necessario alterar os seguintes parametros do php:
  
-   vi /etc/php/7.2/apache2/php.ini 
+    vi /etc/php/7.2/apache2/php.ini 
    
     post_max_size = 16M  #padrão 8M
     max_execution_time = 300 #tempo de execucao maximo de um script, padrao 30
