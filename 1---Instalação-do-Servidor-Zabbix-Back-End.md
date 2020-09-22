@@ -1,3 +1,5 @@
+# Instalação do Zabbix Back-End
+
 Para a reprodução deste passo a passo foi utilizado o manual de instalação do zabbix disponível no item 4.4.2 do manual do zabbix com algumas adaptações. (Disponível em https://www.zabbix.com/documentation/4.4/manual/installation)
 
 #1. Baixou-se o pacote de instalacao digitando o comando abaixo no terminal do Linux:
@@ -68,10 +70,10 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
 
 #Sendo que, diferente do que preve a documentação os seguintes pacotes nao sao necessarios, pois sera usado o banco de dados mysql:
 
-   ibm_db2
-   oci8
-   pgsql
-   sqlite3
+    ibm_db2
+    oci8
+    pgsql
+    sqlite3
 
 #11. Para atender a documentacao do zabbix no que diz respeito ao frontend e do local que foi instalado e necessario alterar os seguintes parametros do php:
  
@@ -86,7 +88,7 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
     
     vi /etc/zabbix/apache.conf
     
-        date.timezone = America/Sao_Paulo
+    date.timezone = America/Sao_Paulo
 
 #13. Agora inica-se a instalacao do pacote do front-end do Zabbix
 
@@ -114,11 +116,11 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
 
     apt-get install snmp
 	
-    #Eh necessario instalar o snmp no servidor para realizar verificacoes de informacoes de agentes snmp que estejam na rede atraves dos utilitarios do snmp.
+#Eh necessario instalar o snmp no servidor para realizar verificacoes de informacoes de agentes snmp que estejam na rede atraves dos utilitarios do snmp.
 
     apt-get install snmp-mibs-downloader
 
-    #O mibs e a base de informacoes de gerenciamento que monitora os objetos de rede, ou seja, eh o banco de dados do snmp que seta o que sera monitorado e quais sao as informacoes relevantes que deve trazer como resultado.
+#O mibs e a base de informacoes de gerenciamento que monitora os objetos de rede, ou seja, eh o banco de dados do snmp que seta o que sera monitorado e quais sao as informacoes relevantes que deve trazer como resultado.
 
 #19. Foram instalados os seguintes pacotes complementarem para apoio ao monitoramento e configuracao de rede:
     
@@ -126,7 +128,6 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
     apt-get openssh-server #Servidor ssh, necessario para realizar login remoto via ssh
     apt-get traceroute #Programa que verifica o caminho que um pacote faz na rede no inicio ao destino
 
-
 Foi configurado o servidor ntp para sincronizar a hora com os servidores de horas oficias do Brasil, a fim que os dados recebidos dos clientes ntp estejam com horários compatíveis com o servidor.
 
-Para esta etapa foi seguido o manual do ntp.br disponível em \cite{ntp:manual}.
+Para esta etapa foi seguido o manual do ntp.br disponível em https://ntp.br/guia-linux-comum.php.
