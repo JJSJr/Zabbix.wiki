@@ -99,10 +99,10 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
 
 #Sendo que, diferente do que preve a documentação os seguintes pacotes nao sao necessarios, pois sera usado o banco de dados mysql:
 
-   ibm_db2
-   oci8
-   pgsql
-   sqlite3
+    ibm_db2
+    oci8
+    pgsql
+    sqlite3
 
 #11. Para atender a documentacao do zabbix no que diz respeito ao frontend e do local que foi instalado e necessario alterar os seguintes parametros do php:
  
@@ -117,7 +117,7 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
     
     vi /etc/zabbix/apache.conf
     
-        date.timezone = America/Sao_Paulo
+    date.timezone = America/Sao_Paulo
 
 #13. Agora inica-se a instalacao do pacote do front-end do Zabbix
 
@@ -145,11 +145,11 @@ Para a reprodução deste passo a passo foi utilizado o manual de instalação d
 
     apt-get install snmp
 	
-    #Eh necessario instalar o snmp no servidor para realizar verificacoes de informacoes de agentes snmp que estejam na rede atraves dos utilitarios do snmp.
+#Eh necessario instalar o snmp no servidor para realizar verificacoes de informacoes de agentes snmp que estejam na rede atraves dos utilitarios do snmp.
 
     apt-get install snmp-mibs-downloader
 
-    #O mibs e a base de informacoes de gerenciamento que monitora os objetos de rede, ou seja, eh o banco de dados do snmp que seta o que sera monitorado e quais sao as informacoes relevantes que deve trazer como resultado.
+#O mibs e a base de informacoes de gerenciamento que monitora os objetos de rede, ou seja, eh o banco de dados do snmp que seta o que sera monitorado e quais sao as informacoes relevantes que deve trazer como resultado.
 
 #19. Foram instalados os seguintes pacotes complementarem para apoio ao monitoramento e configuracao de rede:
     
