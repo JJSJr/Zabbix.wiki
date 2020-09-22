@@ -14,7 +14,7 @@ Além disso, embora não citados na documentação são necessárias as seguinte
 * Conector fêmea de vídeo (HDMI, VGA ou outro): Caso queira exibir os gráficos em um segundo monitor, como é de costume para esse tipo de aplicação;
 
 
-#** Pré-requisitos Lógicos**
+# ** Pré-requisitos Lógicos**
 
 Os pré-requisitos lógicos iniciais são descritos no momento do download do Zabbix (https://www.zabbix.com/download). Para este procedimento foram usados as seguintes versões:
 
