@@ -1,0 +1,1 @@
+![esquema](https://user-images.githubusercontent.com/56616347/94193225-76c64700-fe86-11ea-8e1e-0b9c777c014b.jpg)
