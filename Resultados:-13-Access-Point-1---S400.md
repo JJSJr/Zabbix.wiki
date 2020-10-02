@@ -14,7 +14,7 @@ As imagens a seguir apresentam cada uma dessas janelas obtidas através do dashb
 
 Visualizando agora cada box, individualmente, apresenta-se o primeiro que mostra conexão com a internet, sendo que 1 representa o estado conectado e 0 desconectado. A imagem abaixo apresenta o estado conectado.
 
-> Access Point 1 - \emph{Box} Conectividade}
+> Access Point 1 - Box Conectividade}
 > ![ap1res2](https://user-images.githubusercontent.com/56616347/94962861-8d475080-04cd-11eb-80d0-4e769f5467a1.png)
 > Fonte: O Autor
 
