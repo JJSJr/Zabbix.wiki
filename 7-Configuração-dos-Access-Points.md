@@ -153,7 +153,7 @@ A partir da atualização 1809 do windows 10, o SNMP, por ser o protocolo opcion
 
 4. Na aba Agente, preenche-se a informação de contato e local do dispositivo e além disso marca-se todos os serviços que serão informados ao servidor de monitoramento.
 
-> Configuração Windows - SNMP - passo 4}
+> Configuração Windows - SNMP - passo 4
 > ![ap2conf4](https://user-images.githubusercontent.com/56616347/94956382-73544080-04c2-11eb-9b4b-59bb61565303.png)
 > Fonte: O Autor
 
@@ -172,7 +172,7 @@ A partir da atualização 1809 do windows 10, o SNMP, por ser o protocolo opcion
 
 7. Clicar em Regras de Entrada > Nova Regra… Na aba lateral [Protocolo e Portas] marcar a opção Tipo de protocolo: ICMPv4, depois clicar em [Avançar]
 
-> Configuração Windows - ICMP - passo 7}
+> Configuração Windows - ICMP - passo 7
 > ![ap2conf7](https://user-images.githubusercontent.com/56616347/94956374-72231380-04c2-11eb-9a62-c3a205d5ee94.png)
 > Fonte: O Autor
 
