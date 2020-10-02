@@ -1,4 +1,4 @@
-Os pré-requisitos para instalação do servidor Zabbix são descritos no manual (https://www.zabbix.com/documentation/current/pt/manual/installation/requirements), entretanto, a fim de facilitar, é apresentado um resumo dos itens necessários:
+Os pré-requisitos para instalação do servidor Zabbix são descritos no manual (https://www.zabbix.com/documentation/current/pt/manual/installation/requirements), entretanto foi compilado um resumo prático dos itens necessários:
 
 # Pré-requisitos Físicos
 
