@@ -1,0 +1,3 @@
+# Balanceamento de Carga
+
+O balanceamento de carga é feito através da análise do uso do processamento. Ou seja, quanto mais do processador estiver utilizando, significa que aquele dispositivo está sendo mais sobrecarregado com demanda. Altas taxas de processamento representam que é necessário um segundo access-point ou algum substituto que suporte maior número de conexões permitindo assim melhor gerenciamento de carga. Baixas taxas de processamento significam que o access-point pode ser substituído por um com menor poder de processamento.
