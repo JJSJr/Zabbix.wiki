@@ -8,7 +8,7 @@ De acordo com as configurações de e-mail realizadas, o servidor zabbix envia u
 
 Na imagem abaixo é apresentada uma das mensagens abertas, a fim de exibir o nível de detalhamento de informações que contém a notificação.
 
-Notificações Recebidas por E-mail - Detalhamento - Exemplo 1
+> Notificações Recebidas por E-mail - Detalhamento - Exemplo 1
 > ![email2](https://user-images.githubusercontent.com/56616347/94964493-473fbc00-04d0-11eb-8017-5706f463cc8d.png)
 > Fonte: O Autor
 
