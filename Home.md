@@ -1,3 +1,6 @@
 Neste repositório contém os procedimentos para a instalação e configuração do servidor zabbix, para monitorar dispositivos access points, sistemas operacionais Linux e Windows obtendo métricas como disponibilidade do link de conexão, balanceamento de carga, organização geral da rede e dashboard interativo e notificações via e-mail para apoio a decisão ao administrador do sistema. Os principais protocolos utilizados para o monitoramento são o SNMP e ICMP.
 
 Os procedimentos aqui descritos foram aplicados em laboratório e verificado êxito.
+
+Este projeto modelo e protótipo visa verificar a aplicação prática para as cidades inteligentes, no qual é proposto
+como caso inicial o monitoramento dos access-points distribuídos na cidade, assim como suas métricas e como projetos futuros o monitoramento de demais dispositivos que se conectam a cidade, como, por exemplo, lixeiras inteligentes, sistema de iluminação dentre outros, de forma que os resultados apresentados em notificações por dashboard ou outros meios sirvam para os responsáveis pela manutenção.
