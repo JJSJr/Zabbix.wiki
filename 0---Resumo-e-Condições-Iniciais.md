@@ -2,7 +2,7 @@
 
 Em uma estrutura de rede convencional, uma organização recebe um link de internet vindo de alguma concessionária governamental ou privada, geralmente através de fibra ótica. Esse link, que normalmente é acima de 1 Giga Byte, após passar pelos servidores necessários (a fim de disponibilizar serviços aos usuários), é distribuído para todos os hosts da referida organização.
 
-Para simular esse cenário, foi utilizado um roteador com ip fixo, previamente configurado na “rede provedora” para iniciar o processo. A imagem abaixo ilustra o modelo da rede:
+Para simular esse cenário, foi utilizado um roteador com ip fixo, previamente configurado na “rede provedora” para iniciar o processo. A imagem abaixo ilustra o modelo da rede, na qual o rack contém todos os equipamentos de hardware e este se liga, através de cabo, aos access points distribuídos em determinada região geográfica.
 
 > Modelo da Implementação
 ![esquema](https://user-images.githubusercontent.com/56616347/94193225-76c64700-fe86-11ea-8e1e-0b9c777c014b.jpg)
