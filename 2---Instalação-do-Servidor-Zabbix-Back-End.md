@@ -2,6 +2,8 @@
 
 Para a reprodução deste passo a passo foi utilizado o manual de instalação do zabbix disponível no item 4.4.2 do manual do zabbix com algumas adaptações. (Disponível em https://www.zabbix.com/documentation/4.4/manual/installation)
 
+Todos os comandos são executados no terminal linux, preferencialmente usando o usuário root.
+
 #1. Baixou-se o pacote de instalacao digitando o comando abaixo no terminal do Linux:
     
     wget https://repo.zabbix.com/zabbix/4.4/ubuntu/pool/main/z/zabbix-release/zabbix-release_4.4-1%2Bbionic_all.deb
