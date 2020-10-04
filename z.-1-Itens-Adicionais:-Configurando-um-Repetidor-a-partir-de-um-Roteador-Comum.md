@@ -35,3 +35,11 @@ A faixa de ip para distribuição do dhcp do repetidor está entre 192.168.0.10 
 > Fonte: O Autor
 
 Outra observação importante é que este roteador não faz parte dos access points utilizados para monitoramento por dois motivos: 1. Não possui o protocolo snmp e 2. É utilizado exclusivamente com o intuito de oferecer a internet aos demais dispositivos.
+
+Abaixo é apresentada uma imagem do dispositivo utilizado.
+
+> Dispositivo Utilizado
+
+> ![repetidor7](https://user-images.githubusercontent.com/56616347/95026447-c7e4f080-0667-11eb-8023-5edc61c7ff08.jpeg)
+
+> Fonte: O Autor
