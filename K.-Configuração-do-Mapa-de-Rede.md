@@ -61,7 +61,7 @@ Por fim basta clicar em aplicar e verificar a mudança do ícone.
 
 * Tipo: Host
 * Nome: SWITCH
-* Host: Conexão com a internet 1 (conforme \autoref{sec:hosts-teste}
+* Host: Conexão com a internet 1
 * Ícone Padrão: Hub-(96)
 
 > Configuração do Mapa - Passo 7
@@ -74,7 +74,7 @@ Por fim basta clicar em aplicar e verificar a mudança do ícone.
 
 * Tipo: Host
 * Nome: INTERNET / DHCP
-* Host: Conexão com a internet 2 (conforme \autoref{sec:hosts-teste}
+* Host: Conexão com a internet 2 
 * Ícone Padrão: Modem-(96)
 
 > Configuração do Mapa - Passo 8
