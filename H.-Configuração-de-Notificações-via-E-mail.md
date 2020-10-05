@@ -28,14 +28,18 @@ Em seguida é realizada a configuração no Zabbix:
 1. No painel do Zabbix acessar [Administração] -> [Tipos de Mídias]:
 
 > Configuração SSMTP - Passo 1
+
 > ![ssmtp1](https://user-images.githubusercontent.com/56616347/94951684-202abf80-04bb-11eb-8856-297cb98f900b.png)
+
 > Fonte: O Autor
 
 
 2. Clicar no link [Email] e preencher as informações conforme a imagem abaixo:
 
 > Configuração SSMTP - Passo 2
+
 > ![ssmtp2](https://user-images.githubusercontent.com/56616347/94951680-1f922900-04bb-11eb-896b-d6d4c079fb56.png)
+
 > Fonte: O Autor
 
 3. Por fim basta clicar no campo atualizar e estará configurado.
