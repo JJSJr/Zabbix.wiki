@@ -5,11 +5,15 @@ O dashboard é um painel configurável que contém todas as informações consid
 Nas imagens 1 e 2 são apresentados o dashboard configurado, chamado "Monitoramento Geral".
 
 > Dashboard (primeira parte)
+
 > ![dashboard1](https://user-images.githubusercontent.com/56616347/94961312-c6ca8c80-04ca-11eb-9ff3-f99ca7efc093.png)
+
 > Fonte: O Autor
 
 > Dashboard (segunda parte)
+
 > ![dashboard2](https://user-images.githubusercontent.com/56616347/94961316-c7fbb980-04ca-11eb-83a3-3ea03dd0ce5e.png)
+
 > Fonte: O Autor
 
 Os itens que compõem o dashboard são:
