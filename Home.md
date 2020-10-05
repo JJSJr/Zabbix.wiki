@@ -3,4 +3,4 @@ Neste repositório contém os procedimentos para a instalação e configuração
 Os procedimentos aqui descritos foram aplicados em laboratório e verificado êxito.
 
 Este projeto modelo e protótipo visa verificar a aplicação prática para as cidades inteligentes, no qual é proposto
-como caso inicial o monitoramento dos access-points distribuídos na cidade, assim como suas métricas. Como projetos futuros vislumbra-se o monitoramento de demais dispositivos que se conectam a cidade, como, por exemplo, lixeiras inteligentes, sistema de iluminação dentre outros, de forma que os resultados apresentados em notificações por dashboard ou outros meios sirvam para os responsáveis pela manutenção.
+como caso inicial o monitoramento dos access-points distribuídos na cidade, assim como suas métricas. Como projetos futuros vislumbra-se o monitoramento de demais dispositivos que se conectam a cidade, como, por exemplo, lixeiras inteligentes, sistema de iluminação dentre outros, de forma que os resultados apresentados em notificações por dashboard ou outros meios sirvam para os responsáveis pela manutenção dos serviços relacionados.
