@@ -3,7 +3,9 @@
 Cabem as mesma observações para o Access Point 2, em relação ao Acess Point 1. Deste modo, será apresentado, correntemente, as imagens, deixando discussões adicionais para o próximo tópico.
 
 > Access Point 2 - Boxes
+
 > ![ap2res1](https://user-images.githubusercontent.com/56616347/94963685-e663b400-04ce-11eb-9b27-4d22c0a0b668.png)
+
 > Fonte: O Autor
 
 ***
